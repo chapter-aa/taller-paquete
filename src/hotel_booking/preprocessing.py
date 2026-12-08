@@ -1,4 +1,4 @@
-"""Funciones de limpieza del dataset Hotel Booking."""
+cd """Funciones de limpieza del dataset Hotel Booking."""
 
 import pandas as pd
 
