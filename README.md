@@ -13,6 +13,8 @@ correrlo; con *Pull* recibes las actualizaciones.
 |---|---|
 | `notebooks/cargar-datos.py` | Baja los datos al catálogo de Databricks y muestra cómo son. Se corre una vez |
 | `notebooks/preprocesamiento.py` | El "antes": todo el preprocesamiento en un notebook |
+| `notebooks/entrenar.py` | Entrena el modelo y deja un run en MLflow con el código y los datos que usó |
+| `notebooks/buscar.py` | Busca hiperparámetros con Optuna: un run padre con 30 hijos |
 | `src/hotel_booking/` | El "después": el código como paquete de Python |
 | `tests/` | Las pruebas, que se corren con pytest |
 | `pyproject.toml` | Nombre del paquete, dependencias y configuración de las herramientas |
