@@ -11,7 +11,7 @@ En `project_config.yml`, cambia el `learning_rate` y guarda el archivo. **No hag
   learning_rate: 0.1
 ```
 
-## Tarea 5: el candidato a champion
+## Tarea 6: el candidato a champion
 
 Crea un notebook **fuera** de la carpeta `taller-paquete` (por ejemplo, en tu carpeta de usuario), conéctalo a
 *Serverless* y pega esto en una celda. Si lo pegas dentro de la carpeta Git, ensucias el repositorio.
